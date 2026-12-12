@@ -1,0 +1,8 @@
+{
+  "name": "Kids Daily Routine & Chore Reward Chart Maker",
+  "description": "Create and customize a 100% vector printable weekly kids chore and daily routine reward chart with selectable icons, tracking styles, and print themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
