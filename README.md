@@ -1,3 +1,5 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
 # Kids Daily Routine & Chore Reward Chart Maker
 
 Create a personalized, print-ready weekly chore and daily routine chart for your kids in minutes—right from your browser. **Kids Daily Routine & Chore Reward Chart Maker** lets parents and caregivers customize 5 to 10 daily chores with friendly flat vector icons, set a weekly reward goal and star target, pick checkboxes, stars, or sticker circles, and download a crisp 100% vector PDF in US Letter or A4.
